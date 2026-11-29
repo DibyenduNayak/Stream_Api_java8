@@ -9,5 +9,6 @@ public class Demo {
         String word="hello world";
       String res= Arrays.stream(word.split(" ")).map(w -> new StringBuilder(w).reverse().toString()).collect(Collectors.joining(" "));
         System.out.println(res);
+        System.out.println("adding some functionality to remote");
     }
 }
