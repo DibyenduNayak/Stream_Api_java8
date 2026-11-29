@@ -9,7 +9,7 @@ public class CountTheFrequencyOfEaCharacter {
       // Map<Character,Long> count= str.chars().mapToObj(c -> (char)c).collect(Collectors.groupingBy(c -> c,Collectors.counting()));
      Map<Character,Long> count=   str.chars().mapToObj(c -> (char)c).collect(Collectors.groupingBy(c -> c,Collectors.counting()));
         System.out.println(count);
-        System.out.println("this is frequency of each character");
+        System.out.println("count frequency of each character");
     }
 }
 
