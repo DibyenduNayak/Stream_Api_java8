@@ -10,5 +10,11 @@ public class Demo {
       String res= Arrays.stream(word.split(" ")).map(w -> new StringBuilder(w).reverse().toString()).collect(Collectors.joining(" "));
         System.out.println(res);
         System.out.println("adding some functionality to remote");
+        System.out.println("hey this is a new functionality");
+        System.out.println("2nd code");
+
+    
+    
+
     }
 }
